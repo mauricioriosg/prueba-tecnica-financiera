@@ -1,0 +1,47 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: pruebafinaciera-db
+    environment:
+      POSTGRES_USER: pruebafinaciera
+      POSTGRES_PASSWORD: pruebafinaciera
+      POSTGRES_DB: pruebafinaciera
+    ports:
+      # Host 5432 is already taken by a local PostgreSQL install, so we
+      # publish the docker Postgres on 5433 to avoid the conflict.
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pruebafinaciera -d pruebafinaciera"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+    container_name: pruebafinaciera-backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://pruebafinaciera:pruebafinaciera@db:5432/pruebafinaciera
+      PAYMENT_API_URL: ""
+      CORS_ORIGIN: http://localhost:5173
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: pruebafinaciera-frontend
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  pgdata:

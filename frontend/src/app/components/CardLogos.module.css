@@ -1,0 +1,39 @@
+.wrap {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  margin-bottom: var(--space-3);
+}
+
+.visa {
+  font-style: italic;
+  font-weight: 800;
+  color: #1a1f71;
+  border: 1px solid #1a1f71;
+  border-radius: var(--radius-sm);
+  padding: 2px 6px;
+  letter-spacing: 1px;
+  font-size: var(--text-sm);
+}
+
+.mastercard {
+  display: inline-flex;
+  align-items: center;
+}
+
+.mcRed,
+.mcYellow {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.mcRed {
+  background: #eb001b;
+}
+
+.mcYellow {
+  background: #f79e1b;
+  margin-left: -10px;
+  mix-blend-mode: multiply;
+}

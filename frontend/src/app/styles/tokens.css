@@ -1,0 +1,66 @@
+:root {
+  /* Palette — "terminal de pagos de precisión" */
+  --color-bg: #e9eef3;            /* papel slate frío (no gris genérico) */
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f7fa;
+  --color-ink: #0f1b2d;           /* tinta navy para títulos y datos */
+  --color-text: #16263a;
+  --color-muted: #5b6b7f;
+  --color-border: #d4dce6;
+
+  --color-primary: #0e7c6b;       /* teal profundo — confiable, no indigo */
+  --color-primary-hover: #0a6154;
+  --color-primary-contrast: #ffffff;
+
+  --color-gold: #b9852a;          /* firma: sello/accento del comprobante */
+  --color-gold-soft: #f3e7cf;
+
+  --color-success: #0f7a4d;
+  --color-success-bg: #d8f1e4;
+  --color-danger: #c0392b;
+  --color-danger-bg: #fbe4e0;
+  --color-warning: #9a6b00;
+  --color-warning-bg: #fbeed0;
+  --color-info: #1f5fa8;
+  --color-info-bg: #dceafb;
+
+  --color-focus: #14b8a6;         /* anillo de foco teal */
+  --color-focus-bg: #cdeee9;      /* halo de foco teal suave */
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(15, 27, 45, 0.06), 0 1px 3px rgba(15, 27, 45, 0.08);
+  --shadow-md: 0 6px 18px rgba(15, 27, 45, 0.08), 0 2px 6px rgba(15, 27, 45, 0.05);
+  --shadow-lg: 0 24px 60px rgba(15, 27, 45, 0.22);
+
+  /* Typography — 3 roles */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-display: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.9rem;
+  --text-3xl: 2.4rem;
+
+  /* Motion */
+  --transition: 160ms cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

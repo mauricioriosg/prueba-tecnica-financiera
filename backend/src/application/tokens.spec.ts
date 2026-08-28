@@ -1,0 +1,23 @@
+import {
+  PRODUCT_REPOSITORY,
+  CUSTOMER_REPOSITORY,
+  DELIVERY_REPOSITORY,
+  TRANSACTION_REPOSITORY,
+  PAYMENT_GATEWAY,
+  FEE_POLICY,
+  IDEMPOTENCY_STORE,
+  SQL_EXECUTOR,
+} from './tokens';
+
+describe('application tokens', () => {
+  it('exposes stable string tokens', () => {
+    expect(PRODUCT_REPOSITORY).toBe('PRODUCT_REPOSITORY');
+    expect(CUSTOMER_REPOSITORY).toBe('CUSTOMER_REPOSITORY');
+    expect(DELIVERY_REPOSITORY).toBe('DELIVERY_REPOSITORY');
+    expect(TRANSACTION_REPOSITORY).toBe('TRANSACTION_REPOSITORY');
+    expect(PAYMENT_GATEWAY).toBe('PAYMENT_GATEWAY');
+    expect(FEE_POLICY).toBe('FEE_POLICY');
+    expect(IDEMPOTENCY_STORE).toBe('IDEMPOTENCY_STORE');
+    expect(SQL_EXECUTOR).toBe('SQL_EXECUTOR');
+  });
+});
